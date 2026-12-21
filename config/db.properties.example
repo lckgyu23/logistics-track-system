@@ -1,0 +1,25 @@
+# =====================================================================
+# 数据库连接配置示例（本文件可以提交到 GitHub，不含真实密码）
+#
+# 使用方法：
+#   1. 复制本文件为 config/db.properties
+#   2. 按你本机 MySQL 的实际情况修改下面三项
+#   3. db.properties 已被 .gitignore 排除，不会被提交，可放心填写密码
+# =====================================================================
+
+# JDBC 连接串
+#   localhost:3307   —— 本项目便携版 MySQL 8.4 默认使用 3307 端口；
+#                       如果你的 MySQL 使用默认 3306 端口，请改成 3306
+#   useSSL=false&allowPublicKeyRetrieval=true
+#                    —— MySQL 8 默认认证插件 caching_sha2_password 在
+#                       非 SSL 连接下需要允许获取服务器公钥
+#   serverTimezone=Asia/Shanghai —— 明确时区，避免时间相差 8 小时问题
+#   characterEncoding=UTF-8      —— 保证中文正常读写
+db.url=jdbc:mysql://localhost:3307/logistics_system?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=UTF-8
+
+# 数据库用户名
+db.user=root
+
+# 数据库密码（本项目便携版 MySQL 初始化时未设置密码，留空即可；
+# 如果你自行设置了密码，请只填写在 db.properties 中，不要提交到 GitHub）
+db.password=

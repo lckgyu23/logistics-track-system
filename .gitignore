@@ -1,0 +1,29 @@
+# ===== IDE / 构建产物 =====
+.idea/
+.vscode/
+target/
+out/
+bin/
+*.class
+*.iml
+lib/*.jar
+
+# ===== 数据库真实密码配置（db.properties.example 可以提交） =====
+db.properties
+config/db.properties
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
+_temp/
+
+# ===== 试卷原件（仅本地留存，不提交） =====
+26级计科*试题A卷*.docx
